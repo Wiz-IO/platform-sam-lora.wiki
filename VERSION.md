@@ -1,3 +1,8 @@
+[19.11.2019]
+* Arduino builder
+* Arduino base core
+* Arduino Serial and GPIO
+
 [17.11.2019]
 * Example AES https://github.com/Wiz-IO/framework-sam-lora/tree/master/examples/arduino_aes
 * Add library AESClass https://github.com/Wiz-IO/framework-sam-lora/tree/master/arduino/libraries/AES
