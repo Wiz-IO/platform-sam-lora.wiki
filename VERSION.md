@@ -1,6 +1,6 @@
 [19.11.2019]
 * Arduino builder
-* Arduino base core
+* Fix Arduino base core
 * Arduino Serial and GPIO
 
 [17.11.2019]
