@@ -1,3 +1,6 @@
+[21.11.2019]
+* Arduino fix variant
+
 [19.11.2019]
 * Arduino builder
 * Fix Arduino base core
