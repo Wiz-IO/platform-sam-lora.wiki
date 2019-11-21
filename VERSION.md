@@ -1,5 +1,6 @@
 [21.11.2019]
 * Arduino fix variant
+* Add library simple Timer
 
 [19.11.2019]
 * Arduino builder
