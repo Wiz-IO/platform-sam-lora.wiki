@@ -1,3 +1,6 @@
+[22.11.2019]
+* Arduino allocator [umm_malloc](https://github.com/rhempel/umm_malloc)
+
 [21.11.2019]
 * Arduino fix variant
 * Add library simple Timer
