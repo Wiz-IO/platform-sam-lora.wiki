@@ -1,6 +1,6 @@
 
 ## INI
-[PIO docs](https://docs.platformio.org/en/latest/projectconf/section_env.html)
+[PIO Docs - Section](https://docs.platformio.org/en/latest/projectconf/section_env.html)
 
 ```ini
 [env:samr34xpro]
