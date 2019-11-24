@@ -9,13 +9,15 @@ framework = baremetal
 
 board_build.asf = enable
 
-;-D AC_CALLBACK_MODE=true
-;-D ADC_CALLBACK_MODE=true
-;-D DAC_CALLBACK_MODE=true
-;-D USART_CALLBACK_MODE=true
-;-D SPI_CALLBACK_MODE=true
-;-D I2C_MASTER_CALLBACK_MODE=true
-;-D TCC_ASYNC=true
-;-D TRNG_CALLBACK_MODE=true
-;-D WDT_CALLBACK_MODE=true
+;-D flags
+;build_flags =
+;-DAC_CALLBACK_MODE=true
+;-DADC_CALLBACK_MODE=true
+;-DDAC_CALLBACK_MODE=true
+;-DUSART_CALLBACK_MODE=true
+;-DSPI_CALLBACK_MODE=true
+;-DI2C_MASTER_CALLBACK_MODE=true
+;-DTCC_ASYNC=true
+;-DTRNG_CALLBACK_MODE=true
+;-DWDT_CALLBACK_MODE=true
 ```
