@@ -14,7 +14,7 @@ framework = baremetal
 ;ENABLE ASF, default empty, only CMSIS
 board_build.asf = enable
 
-;OTHER -D flags
+;OTHER -D flags for ASF
 ;build_flags =
 ;   -DAC_CALLBACK_MODE=true
 ;   -DADC_CALLBACK_MODE=true
