@@ -4,7 +4,7 @@ The **Advanced Software Framework (ASF)** provides a rich set of proven drivers 
 
 [LINK Boards](https://asf.microchip.com/docs/latest/)
 
-_Note: This ASF support only SAMR34/35_
+_Note: This platform support only ASF for SAMR34/35_
 
 ## INI
 [PIO Docs - Section](https://docs.platformio.org/en/latest/projectconf/section_env.html)
