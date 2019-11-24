@@ -7,6 +7,9 @@ platform = sam-lora
 board = samr34xpro
 framework = baremetal
 
+;monitor_port = COMx     
+;monitor_speed = 115200  
+
 ;ENABLE ASF, default empty, only CMSIS
 board_build.asf = enable
 
