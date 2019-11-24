@@ -7,7 +7,7 @@ platform = sam-lora
 board = samr34xpro
 framework = baremetal
 
-;ENABLE ASF
+;ENABLE ASF, default only CMSIS
 board_build.asf = enable
 
 ;OTHER -D flags
