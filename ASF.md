@@ -22,3 +22,6 @@ board_build.asf = enable
 ;   -DTRNG_CALLBACK_MODE=true
 ;   -DWDT_CALLBACK_MODE=true
 ```
+
+## Examples
+* [Blink](https://github.com/Wiz-IO/framework-sam-lora/tree/master/examples/asf_blink)
