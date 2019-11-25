@@ -1,6 +1,7 @@
 [25.11.2019]
 * Add Arduino RFClass
 * Add example [arduino-simple-lora](https://github.com/Wiz-IO/framework-sam-lora/tree/master/examples/arduino_simple_lora)
+* Add Arduino library and example [Beelan-LoRaWAN](https://github.com/BeelanMX/Beelan-LoRaWAN)
 
 [24.11.2019]
 * Add ASF
