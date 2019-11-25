@@ -1,3 +1,7 @@
+[25.11.2019]
+* Add Arduino RFClass
+* Add example [arduino-simple-lora](https://github.com/Wiz-IO/framework-sam-lora/tree/master/examples/arduino_simple_lora)
+
 [24.11.2019]
 * Add ASF
 
