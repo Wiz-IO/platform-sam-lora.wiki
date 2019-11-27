@@ -1,3 +1,8 @@
+[27.11.2019]
+* Fix RTC sleep/wakeup
+* Add ADC A0, A1
+* Add [LoRaLib](https://github.com/Wiz-IO/framework-sam-lora/tree/master/arduino/libraries/LoRaLib)
+
 [26.11.2019]
 * Fix and Test library **Beelan-LoRaWAN**
 
