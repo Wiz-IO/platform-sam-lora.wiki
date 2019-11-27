@@ -1,5 +1,5 @@
 [27.11.2019]
-* Fix RTC sleep/wakeup
+* Fix [RTC sleep/wakeup](https://github.com/Wiz-IO/framework-sam-lora/tree/master/arduino/libraries/RTC)
 * Add ADC A0, A1
 * Add [LoRaLib](https://github.com/Wiz-IO/framework-sam-lora/tree/master/arduino/libraries/LoRaLib)
 
