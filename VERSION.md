@@ -1,3 +1,6 @@
+[13.12.2019]
+* RTC can backup uint32[ 4 ] values in sleep backup mode [example](https://github.com/Wiz-IO/framework-sam-lora/blob/master/examples/arduino_rtc_psm/src/main.cpp)
+
 [02.12.2019]
 * Fix RF & RTC for sleep mode
 * Example: [RTC_PSM](https://github.com/Wiz-IO/framework-sam-lora/tree/master/examples/arduino_rtc_psm)
